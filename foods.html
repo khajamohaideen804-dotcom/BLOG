@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Chicken Biryani Will Always Be My Favourite</title>
+  <style>
+    :root {
+      --bg: #fff7f2;
+      --paper: #fffdfa;
+      --ink: #482a33;
+      --muted: #8b6b73;
+      --rose: #d95d6a;
+      --amber: #e8a24a;
+      --blush: #fde9e6;
+      --rule: #f3dedb;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.85;
+      background:
+        radial-gradient(circle at 12% 4%, rgba(233, 162, 74, 0.16), transparent 34%),
+        radial-gradient(circle at 88% 96%, rgba(217, 93, 106, 0.14), transparent 38%),
+        var(--bg);
+    }
+
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 58px 22px 50px;
+    }
+
+    .hero {
+      position: relative;
+      padding: 44px 38px;
+      border-radius: 28px;
+      color: #fff;
+      background: linear-gradient(135deg, #c94d5e 0%, var(--rose) 52%, var(--amber) 100%);
+      box-shadow: 0 26px 50px -26px rgba(137, 58, 70, 0.6);
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      right: -70px;
+      bottom: -100px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 0 0 30px rgba(255, 255, 255, 0.06),
+                  0 0 0 60px rgba(255, 255, 255, 0.04);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      position: relative;
+      margin: 0 0 14px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: #ffe9d9;
+    }
+
+    h1 {
+      position: relative;
+      margin: 0;
+      max-width: 22ch;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 5.6vw, 3rem);
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+
+    .hero .line {
+      position: relative;
+      width: 64px;
+      height: 4px;
+      margin-top: 24px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.75);
+    }
+
+    .story {
+      margin-top: 30px;
+      padding: clamp(26px, 5vw, 46px);
+      background: var(--paper);
+      border: 1px solid var(--rule);
+      border-radius: 24px;
+      box-shadow: 0 18px 40px -28px rgba(72, 42, 51, 0.3);
+    }
+
+    .story > p {
+      margin: 0 0 1.4em;
+      font-size: 1.06rem;
+    }
+
+    .story > p:last-of-type { margin-bottom: 1.7em; }
+
+    .chapter {
+      margin: 34px 0 16px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .chapter h2 {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.45rem;
+      color: var(--rose);
+    }
+
+    .chapter::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--rule), transparent);
+    }
+
+    .chapter .dot {
+      flex: 0 0 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+
+    .quote {
+      position: relative;
+      margin: 0;
+      padding: 30px 34px 30px 52px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, var(--blush), #fff2e2);
+      border: 1px solid #f6d9d2;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.32rem;
+      font-style: italic;
+      color: #a13f50;
+      text-align: center;
+    }
+
+    .quote::before {
+      content: "\201C";
+      position: absolute;
+      left: 16px;
+      top: 8px;
+      color: rgba(217, 93, 106, 0.35);
+      font-size: 4rem;
+      line-height: 1;
+    }
+
+    footer {
+      margin-top: 26px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 560px) {
+      .page { padding: 34px 14px 36px; }
+      .hero { padding: 32px 24px; border-radius: 20px; }
+      .story { padding: 24px 20px; }
+      .story > p { font-size: 1rem; }
+      .quote { padding: 26px 22px 26px 42px; font-size: 1.12rem; }
+      .quote::before { left: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Food &amp; Family</p>
+      <h1>Why Chicken Biryani Will Always Be My Favourite</h1>
+      <div class="line"></div>
+    </header>
+
+    <article class="story">
+      <p>For me, chicken biryani has never been just another meal. It’s tied to too many good memories for that. Whenever relatives came over when I was a kid, we almost always celebrated by making biryani. Sitting together with everyone, eating, talking, and just enjoying the food are honestly some of my happiest childhood memories. That’s probably where I learned that a meal always tastes better when you’re sharing it with the people you care about.</p>
+
+      <div class="chapter"><span class="dot"></span><h2>Sunday Lunches</h2></div>
+      <p>My favourite time to have chicken biryani has always been Sunday lunch. Sometimes we make it at home, and other times my family gets it from our favourite restaurant. Either way, it feels like the best part of the week. Even now, eating it takes me straight back to those days and brings back that same simple happiness.</p>
+
+      <div class="chapter"><span class="dot"></span><h2>The Memories That Stick</h2></div>
+      <p>Childhood goes by fast, and it’s easy to forget a lot of the little details as you get older. Some memories naturally fade, but the ones connected to your favourite food seem to stick around. For me, a plate of chicken biryani instantly brings back thoughts of festivals, family get-togethers, and just feeling loved as a kid.</p>
+
+      <p>I’m sure I’ll try plenty of amazing dishes in the future, but I don’t think anything will ever replace chicken biryani for me. It’s more than just a favourite food from my childhood. It’s a reminder of my family, the good times we had, and how happy those days were.</p>
+
+      <blockquote class="quote">"Good food fills the stomach, but childhood food memories fill the heart."</blockquote>
+    </article>
+
+    <footer>Shared with family, remembered forever</footer>
+  </main>
+</body>
+</html>
